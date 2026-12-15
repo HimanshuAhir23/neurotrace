@@ -1,5 +1,4 @@
 """
-
 Production-grade activity tracking backend.
 
 FIXES APPLIED (vs original prototype):
