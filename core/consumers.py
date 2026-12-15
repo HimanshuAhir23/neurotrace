@@ -2,6 +2,7 @@ from channels.generic.websocket import AsyncWebsocketConsumer
 import json
 
 
+
 class DashboardConsumer(AsyncWebsocketConsumer):
 
     GROUP_NAME = "dashboard"
